@@ -48,6 +48,11 @@ details[open] summary:after{content:'−'}
 summary:hover{color:var(--blue)}
 details p{padding:0 22px 24px 40px;max-width:68ch}
 h3{font-size:28px;line-height:1.25;max-width:39ch;margin-bottom:14px}
+article{scroll-margin-top:24px}
+article+article{margin-top:30px;border-top:1px solid var(--line);padding-top:30px}
+.abstract{margin:14px 0;max-width:62ch}
+.links{display:flex;flex-wrap:wrap;gap:9px 24px;font-size:16px}
+.links a{overflow-wrap:anywhere}
 footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--grey);font-size:14px;gap:18px}
 footer p{max-width:70ch}
 @media(max-width:820px){
@@ -66,7 +71,7 @@ footer{align-items:start;flex-direction:column}
 <body>
 <header id="top">
 <div class="brand"><svg viewBox="0 0 54 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="5"><path d="M0 4h54M0 14h18m18 0h18M0 24h6m6 0h6m18 0h6m6 0h6"/><path d="M0 34h54" stroke-dasharray="2 2 2 6 2 2 2 18" stroke-width="4"/></svg>Salp Research</div>
-<nav aria-label="Main"><a href="#research">Research</a><a href="#paper">Publication</a></nav>
+<nav aria-label="Main"><a href="#research">Research</a><a href="#paper">Publications</a></nav>
 </header>
 <main>
 <section class="hero">
@@ -92,15 +97,26 @@ footer{align-items:start;flex-direction:column}
 <div><h2>Open questions</h2></div>
 <div>
 <details><summary><span class="idx">01</span>Digits and the Cantor set</summary><p>Can an irrational number with a terminating square use only 0 and 3 in base four? I’m studying the carries created when the digit sequence is multiplied by itself.</p></details>
-<details><summary><span class="idx">02</span>Sums and products along power orbits</summary><p>Start with a number and square it repeatedly. If we keep only selected terms, which algebraic relations can survive between the resulting sums, products and their derivatives?</p></details>
+<details><summary><span class="idx">02</span>Sums and products along power orbits</summary><p>Start with a number and square it repeatedly. If we keep only selected terms, which algebraic relations can survive between the resulting sums, products and their derivatives? <a href="#power-orbits">Read the preprint</a></p></details>
 <details><summary><span class="idx">03</span>Counting rational approximations</summary><p>How often does a reduced fraction land close to a given real number when the target shifts with the denominator? I’m looking at how common prime factors affect the count.</p></details>
 </div>
 </section>
 <section id="paper">
-<h2>Publication</h2>
-<div><h3><a href="https://arxiv.org/abs/math/0505074">On a problem of K. Mahler: Diophantine approximation and Cantor sets ↗</a></h3>
+<h2>Publications</h2>
+<div>
+<article id="power-orbits">
+<h3><a href="./Salp-Power-Orbits-I-v1-DOI.pdf">Algebraic relations for sums and products along power orbits</a></h3>
+<p>Cem Salp</p>
+<p>Preprint · v1 · <time datetime="2026-12-15">15 December 2026</time></p>
+<p class="abstract">Can substituting a number into a formula create a new polynomial relation? For the sums and products studied here, every relation at a suitable algebraic point comes from an identity between the functions.</p>
+<p class="links"><a href="./Salp-Power-Orbits-I-v1-DOI.pdf" type="application/pdf">Read PDF</a><a href="https://doi.org/10.5281/zenodo.25249906">DOI 10.5281/zenodo.25249906 ↗</a></p>
+</article>
+<article>
+<h3><a href="https://arxiv.org/abs/math/0505074">On a problem of K. Mahler: Diophantine approximation and Cantor sets ↗</a></h3>
 <p>Jason Levesley, Cem Salp and Sanju Velani</p>
-<p>Preprint · 2005</p></div>
+<p>Preprint · 2005</p>
+</article>
+</div>
 </section>
 </main>
 <footer><p>AI assists with developing and checking arguments. The open questions above describe work in progress.</p><a href="#top">Top ↑</a></footer>
