@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Salp Research — Cem Salp</title>
-<meta name="description" content="Independent mathematical research by Cem Salp. Explore the Cantor set and questions in Diophantine approximation and number theory.">
+<meta name="description" content="Cem Salp’s independent research in number theory, including fractals, algebraic independence and Diophantine approximation.">
 <style>
 :root{--ink:#17233b;--grey:#4a5871;--paper:#fbfaf6;--blue:#244ebc;--line:#d2d6df;--serif:Georgia,'Times New Roman',serif}
 *{box-sizing:border-box}
@@ -78,7 +78,7 @@ footer{align-items:start;flex-direction:column}
 <div>
 <span class="kicker">Cem Salp &nbsp; / &nbsp; Independent research</span>
 <h1>Experiments in<br><em>number theory</em></h1>
-<p class="intro">I’m a software engineer with a PhD in mathematics. I use code and AI-assisted mathematical reasoning to explore how the digits of a number constrain what it can be.</p>
+<p class="intro">I’m a software engineer with a PhD in mathematics. I explore questions in number theory through computation and proof.</p>
 </div>
 <figure aria-labelledby="graphic-title">
 <div class="tools"><span class="kicker" id="graphic-title">Cantor staircase</span><div class="buttons"><button id="minus" aria-label="Remove a step">−</button><span id="stage">Step 3</span><button id="plus" aria-label="Add a step">+</button></div></div>
@@ -94,11 +94,11 @@ footer{align-items:start;flex-direction:column}
 </figure>
 </section>
 <section id="research">
-<div><h2>Open questions</h2></div>
+<div><h2>Research interests</h2></div>
 <div>
-<details><summary><span class="idx">01</span>Digits and the Cantor set</summary><p>Can an irrational number with a terminating square use only 0 and 3 in base four? I’m studying the carries created when the digit sequence is multiplied by itself.</p></details>
-<details><summary><span class="idx">02</span>Sums and products along power orbits</summary><p>Start with a number and square it repeatedly. If we keep only selected terms, which algebraic relations can survive between the resulting sums, products and their derivatives? Read <a href="#power-orbits">Paper I</a> and <a href="#power-orbits-ii">Paper II</a>.</p></details>
-<details><summary><span class="idx">03</span>Counting rational approximations</summary><p>How often does a reduced fraction land close to a given real number when the target shifts with the denominator? I’m looking at how common prime factors affect the count.</p></details>
+<details><summary><span class="idx">01</span>Fractals and the Cantor set</summary><p>What can the shape of a fractal tell us about the numbers it contains?</p></details>
+<details><summary><span class="idx">02</span>Algebraic independence</summary><p>How can we tell whether a polynomial equation connects numbers defined by different formulas? Read <a href="#power-orbits">Paper I</a> and <a href="#power-orbits-ii">Paper II</a>.</p></details>
+<details><summary><span class="idx">03</span>Diophantine approximation</summary><p>How closely can fractions approximate a real number? What makes some numbers easier to approximate than others?</p></details>
 </div>
 </section>
 <section id="paper">
@@ -126,7 +126,7 @@ footer{align-items:start;flex-direction:column}
 </div>
 </section>
 </main>
-<footer><p>AI assists with developing and checking arguments. The open questions above describe work in progress.</p><a href="#top">Top ↑</a></footer>
+<footer><p>I use AI to help develop and check mathematical arguments.</p><a href="#top">Top ↑</a></footer>
 <script>
 const get=id=>document.getElementById(id);
 let depth=3;
